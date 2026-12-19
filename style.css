@@ -1,0 +1,31 @@
+body{margin:0;padding:0;font-family:Arial;}
+
+.banner{
+background:url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=900');
+background-size:cover;
+background-position:center;
+color:white;
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:0 20px;
+}
+
+.banner h1{margin:0;font-size:32px;}
+.banner p{font-size:16px;line-height:22px;max-width:600px;}
+
+.btn{
+background:#2E7D32;
+color:white;
+border:none;
+padding:12px 28px;
+border-radius:5px;
+font-weight:bold;
+cursor:pointer;
+margin-top:10px;
+}
+
+#forest{padding:20px;text-align:center;}
